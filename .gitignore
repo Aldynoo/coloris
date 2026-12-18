@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# .NET
+bin/
+obj/
+.vs/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
